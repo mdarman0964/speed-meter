@@ -67,3 +67,7 @@ python3 tools/make-icon.py
 এরপর Android SDK build-tools 34 ও JDK 17 দিয়ে `bash build-apk.sh` চালালে
 `build/manual/speed-meter-0.7.0.apk` তৈরি হবে। স্ক্রিপ্টে টুলচেইনের পথ
 (`~/workspace/android-toolchain`) নিজের মেশিন অনুযায়ী বদলে নিন।
+
+## Licence
+
+MIT — see [LICENSE](LICENSE).
