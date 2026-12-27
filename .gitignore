@@ -2,3 +2,6 @@ build/
 backup/
 *.apk
 *.keystore
+signing.properties
+*.jks
+*-password.txt

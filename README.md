@@ -1,4 +1,4 @@
-# ⚡ Speed Meter 0.7.0
+# ⚡ Speed Meter 0.7.1
 
 সবার জন্য হালকা ইন্টারনেট স্পিড মিটার অ্যাপ। বিজ্ঞাপন নেই, ট্র্যাকিং নেই, লোকেশন নেই,
 এমনকি ইন্টারনেটের অনুমতিও নেই — স্পিড ফোনের ভেতর থেকেই (Android TrafficStats) পড়া হয়,
@@ -27,7 +27,7 @@
 - "🔋 ব্যাটারি সাশ্রয় থেকে ছাড় দিন" বাটন আছে — ছাড় দিলে ফোন অ্যাপটা বন্ধ করবে না।
 
 ## ইনস্টল
-1. `speed-meter-0.7.0.apk` ফাইলটা ফোনে খুলে ইনস্টল করুন (Android 8 বা তার উপরে)।
+1. `speed-meter-0.7.1.apk` ফাইলটা ফোনে খুলে ইনস্টল করুন (Android 8 বা তার উপরে)।
    "অজানা অ্যাপ ইনস্টল" চাইলে অনুমতি দিন।
 2. অ্যাপ খুলে **▶ স্পিড দেখানো শুরু করো** চাপুন।
 3. নোটিফিকেশনের অনুমতি চাইলে **Allow** দিন — না দিলে উপরে স্পিড দেখা যাবে না।
@@ -54,7 +54,7 @@
 FOREGROUND_SERVICE, FOREGROUND_SERVICE_SPECIAL_USE, POST_NOTIFICATIONS,
 RECEIVE_BOOT_COMPLETED, REQUEST_IGNORE_BATTERY_OPTIMIZATIONS। ইন্টারনেট/লোকেশন/ক্যামেরা/মাইক/ফাইল — কিছুই নেই।
 
-প্যাকেজ: `com.armanteam.speedmeter` · সংস্করণ 0.7.0
+প্যাকেজ: `com.armanteam.speedmeter` · সংস্করণ 0.7.1 · release-signed (স্থায়ী release key দিয়ে সিল করা)
 
 ## সোর্স থেকে বানানো / Build from source
 
@@ -65,8 +65,14 @@ python3 tools/make-icon.py
 ```
 
 এরপর Android SDK build-tools 34 ও JDK 17 দিয়ে `bash build-apk.sh` চালালে
-`build/manual/speed-meter-0.7.0.apk` তৈরি হবে। স্ক্রিপ্টে টুলচেইনের পথ
+`build/manual/speed-meter-0.7.1.apk` তৈরি হবে। স্ক্রিপ্টে টুলচেইনের পথ
 (`~/workspace/android-toolchain`) নিজের মেশিন অনুযায়ী বদলে নিন।
+
+প্রকাশিত APK স্থায়ী release key দিয়ে সিল করা। নিজের key দিয়ে সিল করতে
+`signing.properties` ফাইলে (gitignore-এ আছে, কখনো commit করবেন না)
+`KEYSTORE`, `KEY_ALIAS`, `STORE_PASS_FILE`, `KEY_PASS_FILE`-এর পথ দিন,
+অথবা `SPEED_METER_KEYSTORE` ইত্যাদি environment variable বসান।
+কিছু না দিলে debug key দিয়ে সিল হবে।
 
 ## Licence
 
